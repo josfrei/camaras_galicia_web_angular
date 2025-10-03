@@ -1,0 +1,14 @@
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+
+  @for (camaras_provincia of camarasFiltradas(); track camaras_provincia) {
+
+  <app-camara-list-elemento-provincia
+    [imagenUrl_provincia]="camaras_provincia.url"
+    [nombreConcello_provincia]="camaras_provincia.concello"
+    [nombreCamara_provincia]="camaras_provincia.nomeCamara"
+    [fechaUltimaActualizacion_provincia]="camaras_provincia.fechaUltimaAct"
+    [provincia_provincia]="camaras_provincia.provincia"
+    [identificador]="camaras_provincia.id" />
+  }
+
+</div>

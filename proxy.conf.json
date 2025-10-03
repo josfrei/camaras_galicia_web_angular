@@ -1,0 +1,8 @@
+{
+  "/api": {
+    "target": "https://servizos.meteogalicia.gal",
+    "secure": false,
+    "changeOrigin": true,
+    "pathRewrite": { "^/api": "" }
+  }
+}

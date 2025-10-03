@@ -1,0 +1,25 @@
+<div class="min-h-screen flex flex-col items-center justify-center">
+
+  <p class="text-center text-xl font-bold mb-6">Seleccione unha provincia</p>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6 place-items-center">
+    @for (provincia of prov(); track $index) {
+    <div>
+
+      <!-- RouterLink se indica en el ts -->
+      <button [routerLink]="[provincia.ruta]" class="relative w-[250px] h-[150px] rounded-xl overflow-hidden group">
+
+        <!-- Imagen de fondo -->
+        <div class="w-full h-full bg-cover bg-center" style="background-image: url({{provincia.imagen}})"></div>
+
+        <!-- Overlay con texto (invisible hasta hover) -->
+        <div class="absolute inset-0 flex items-center justify-center bg-black/50 text-white text-lg font-bold
+           opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          {{provincia.nombre.toUpperCase()}}
+        </div>
+      </button>
+
+    </div>
+    }
+  </div>
+</div>

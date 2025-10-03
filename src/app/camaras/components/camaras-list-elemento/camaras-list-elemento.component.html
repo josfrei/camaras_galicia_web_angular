@@ -1,0 +1,13 @@
+<div>
+  <img class="h-auto max-w-full rounded-lg" [src]="imagenUrl()" [alt]="nombreConcello()">
+  <p class="font-bold text-2xl">{{ nombreConcello() }}</p>
+  <p> <span class="font-bold">Nome da cámara:</span> {{ nombreCamara() }}</p>
+  <p><span class="font-bold">Provincia: </span>{{ provincia() }}</p>
+  <button
+    [routerLink]="['/camaras/cam/',identificador()]"
+    [queryParams]="{ from: '/camaras/lista-camaras'}"
+    class="m-auto flex items-center gap-2 px-3 py-2 bg-neutral-200 rounded-lg hover:bg-neutral-300">
+    <img src="assets/img/icono_mas.png" alt="Más info" class="w-5 h-5">
+    <span>INFO</span>
+  </button>
+</div>

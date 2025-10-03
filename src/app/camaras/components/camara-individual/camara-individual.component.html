@@ -1,0 +1,13 @@
+<div class="grid grid-cols-1">
+  @for (datos_cam of camara_individual(); track datos_cam) {
+
+  <app-datos-cam-indiv
+    [imagenUrlIndividual]="datos_cam.url"
+    [nombreConcelloIndividual]="datos_cam.concello"
+    [nombreCamaraIndividual]="datos_cam.nomeCamara"
+    [fechaUltimaActualizacionIndividual]="datos_cam.fechaUltimaAct"
+    [provinciaIndividual]="datos_cam.provincia"
+    [idIndividual]="datos_cam.id" />
+  }
+</div>
+

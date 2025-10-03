@@ -1,0 +1,11 @@
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+
+@for (camaras_favoritos of camaras_favoritos(); track camaras_favoritos) {
+  <app-camaras-list-favoritos-elemento
+    [imagenUrl_favorito]="camaras_favoritos.url"
+    [nombreConcello_favorito]="camaras_favoritos.concello"
+    [nombreCamara_favorito]="camaras_favoritos.nomeCamara"
+    [identificador_favorito]="camaras_favoritos.id" />
+}
+
+</div>
